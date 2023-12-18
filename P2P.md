@@ -1,4 +1,5 @@
 # P2P Relay Client/Server
+P2P system inheritly works with MessageProtocol chek out bla bla
 
 This model is what I personally use on my other projects such as P2PVideocall and Multiplayer Starfighter Game.
 Basically you have a Relay server somewhere in your network, which can act as a local network hub in LAN and/or open to connections from internet if port forwarding is enabled. 
