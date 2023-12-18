@@ -1,4 +1,4 @@
-# Async Tcp client/server
+# Async Tcp Client / Server
 - It is wrapped around SocketAsyncEventArgs to Send/Receive bytes without data manupulation.
 - Async Tcp client/server is core tcp model where byte data is send very efficiently.
 - it is optimised for high traffic small messages where under load messages are concataned and sent as batch.
