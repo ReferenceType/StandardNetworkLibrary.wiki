@@ -5,7 +5,9 @@
 - It is capable of large transfers like file. But it is reccomended to chink the file instead of sending it as singleton.
 - It is using memory pooling, which reduces GC pressure significantly.
 - It is also optimised for high amount of connect disconnect scenarios.
+
 ## Initialisation
+
 Ssl requires certificates to work with. In this case you can either load an existing certificate or generate self signed certificate.
 <br/>Note that certificate generation is not supported on Unity
 ```c
