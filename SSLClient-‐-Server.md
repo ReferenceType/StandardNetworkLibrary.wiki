@@ -47,7 +47,10 @@ server.RemoteCertificateValidationCallback += (_, _, _, _) => { return true; };
 ```
 If you dont assign a callback default looks as this:
 ```c
- private bool DefaultValidationCallback(object sender, X509Certificate certificate, X509Chain chain, SslPolicyErrors sslPolicyErrors)
+ private bool DefaultValidationCallback(object sender, 
+                                        X509Certificate certificate, 
+                                        X509Chain chain, 
+                                        SslPolicyErrors sslPolicyErrors)
  {
      if (sslPolicyErrors == SslPolicyErrors.None)
          return true;
