@@ -14,3 +14,5 @@ Welcome to the StandardNetworkLibrary wiki!
 [Message Protocol](https://github.com/ReferenceType/StandardNetworkLibrary/wiki/6.MessageProtocol)
 
 [P2P](https://github.com/ReferenceType/StandardNetworkLibrary/wiki/7.P2P)
+
+[Security](https://github.com/ReferenceType/StandardNetworkLibrary/wiki/8.Security)
